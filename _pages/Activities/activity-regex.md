@@ -30,14 +30,14 @@ info:
         - "What lines do you think are matched by each of the regular expressions?"
         - "How would you modify the phone number matching regular expression to allow an optional space in-between the area code and phone number?"
     - model: |
-        <img src="https://slideplayer.com/slide/12841769/78/images/34/TREASURE+HUNT%3A+Treasure+Island.jpg" alt="CS Unplugged Finite State Machine Activity">
+        CS Unplugged Finite State Machine Activity (link no longer available)
       title: Languages for a Finite State Machine
       questions:
         - "What pattern of A and B would take one from Shipwreck Bay to Treasure Island?"
         - "What regular expression automatically checks that a series of navigational guesses would lead from Shipwreck Bay to Treasure Island?  Note that <code>[AB]</code> means to match either character A or B once."
         - "Suppose one of the islands is a &quot;trap&quote;, such that once you enter, you can never leave.  How might you change the the flowchart to enforce this?"
       embed: |
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/RegExGroups?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>         
+        (Replit embed no longer available)         
   additional_reading:
     - title: "Regex Parser Online"
       link: "https://regex101.com/"    

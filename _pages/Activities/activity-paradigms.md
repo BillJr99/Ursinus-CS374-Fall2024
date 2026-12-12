@@ -398,7 +398,7 @@ info:
         - "How might you add concurrency to a socket program to allow the program to send data without having to wait to receive a message?"        
   additional_reading:
     - title: "Concise Introduction to Prolog"
-      link: "https://www.cis.upenn.edu/~matuszek/Concise%20Guides/Concise%20Prolog.html"
+      link: "https://web.archive.org/web/20220403114655/https://www.cis.upenn.edu/~matuszek/Concise%20Guides/Concise%20Prolog.html"
     - title: "Bash Syntax Reference"
       link: "https://tiswww.case.edu/php/chet/bash/bashref.html"
     - title: "Bash Scripting Tutorial"
