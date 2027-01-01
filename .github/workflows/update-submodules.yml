@@ -18,7 +18,9 @@ jobs:
       - name: Checkout submodules
         run: |
           git submodule update --init --recursive
-          git submodule update --remote --merge          
+          # _layouts is pinned: a finished semester keeps the syllabus layout its
+          # students had, so the remote update leaves it at the committed pointer.
+          git submodule update --remote --merge -- $(git config -f .gitmodules --get-regexp path | awk '{print $2}' | grep -vx _layouts)
       - name: Commit changes
         uses: stefanzweifel/git-auto-commit-action@v4
         with:
